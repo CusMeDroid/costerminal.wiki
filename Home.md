@@ -10,7 +10,7 @@
   v1.0 by Suryo Dwijayanto
 
 # Logo
-![COS Terminal](favicon.ico)
+![COS Terminal](https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/icon.jpg)
 
 # COS Terminal EXE
 | No | OS | File Eks |
