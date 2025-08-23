@@ -7,10 +7,13 @@
 	!  $$$$$$/!  $$$$$$/ /$$$$$$$/! $$ \/  ! $$!  $$$$$$$      !  $$$$$$/!  $$$$$$/
 	 \______/  \______/ !_______/ !__/     !__/ \_______/       \______/  \______/ 
 
-  v1.0 by Suryo Dwijayanto
+  v1.0.1 by Suryo Dwijayanto
 
 # Logo
-![COS Terminal](https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/icon.jpg)
+![COS Terminal](favicon.ico)
+
+# Tangkapan Layar
+[<img alt="COS Terminal Analisa Website" title="COS Terminal Analisa Website" width="30%" src="https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_01.jpg" />](https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_01.jpg) [<img alt="COS Terminal IyoNie AI" title="COS Terminal IyoNie AI" width="30%" src="https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_02.jpg" />](https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_02.jpg) [<img alt="COS Terminal Mouse" title="COS Terminal Mouse" width="30%" src="https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_03.jpg" />](https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_03.jpg) [<img alt="COS Terminal Joystick" title="COS Terminal Joystick" width="30%" src="https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_04.jpg" />](https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_04.jpg) [<img alt="COS Terminal Handtick" title="COS Terminal Handtick" width="30%" src="https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_05.jpg" />](https://raw.githubusercontent.com/CusMeDroid/costerminal/refs/heads/main/img/ss_05.jpg)
 
 # COS Terminal EXE
 | No | OS | File Eks |
@@ -24,6 +27,9 @@ Notifikasi antivirus tutup saja/tekan simbol x, buat pengecualian, atau matikan 
 Ekstrak file di folder c/d/e bebas, dan jangan pisahkan costerminal.exe dari folder buat pintasan atau shortchut saja.
 ```
 
+# Diagram
+Agar dapat berjalan dengan sesuai yang diharapkan silahkan lihat diagram kami disini => [dir/usecase](https://cusmedroid.github.io/costerminal/usecase/).
+
 # Aplikasi
 Dibawah ini merupakan tabel aplikasi yang dapat di perintah di COS Terminal.
 
@@ -33,6 +39,7 @@ Dibawah ini merupakan tabel aplikasi yang dapat di perintah di COS Terminal.
 | 2. | iyonie AI | Percakapan teks menggunakan AI. prompt. iyonie, setel api terlebih dahulu *Hubungi Developer*. |
 | 3. | Joystick | Mengubah HP menjadi stik PS komputer. prompt. joystick, tunggu hingga server aktif lalu buka 192.1xx.0xx.xxx:8x/joystick di hp anda. |
 | 4. | Mouse | Mengubah HP menjadi mouse kompuser. prompt. mouse, tunggu hingga server aktif lalu buka 192.1xx.0xx.xxx:8x/mouse di hp anda. |
+| 5. | Handtick | Kamera langsung deteksi telapak tangan untuk kegunaan kursor. baca handtick_tool.txt lalu download file, rename jadi handtick_tool.exe dan taruh filenya di dist. |
 
 # Kontak
 1. [Suryo Dwijayanto](mailto://iyortml@gmail.com)
@@ -41,4 +48,3 @@ Dibawah ini merupakan tabel aplikasi yang dapat di perintah di COS Terminal.
 
 # Terimakasih
 [Coffee](https://paypal.me/iyortml)
-
